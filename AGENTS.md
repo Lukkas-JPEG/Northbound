@@ -1,0 +1,4 @@
+# Northbound
+Godot 4.8 Standard, Windows, Forward+. Open project.godot and press F5. Use typed GDScript. World units are metres, north is -Z. Keep gameplay in fixed steps, visual motion in frame updates. Compose systems under the world viewport, keep UI at display resolution. Cache static art by material. Never spawn one rigid body per tile. Keep deterministic seeds for reproducible captures.
+
+Aim for an illustrated miniature Arctic coast, 40 degree fixed camera, ivory snow, ink shadows, warm practical lights, expressive silhouettes. All art and audio here are original procedural work. Preserve slow moments and the absence of combat and economy. Target 60 fps at 1080p on i5-9300H / GTX 1650 Mobile. Profile harbor and fracture stress before reducing detail. Check headless import, run tests and inspect graphical captures after changes. See README.md.
